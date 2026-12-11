@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/OriginZero.png" alt="Origin Zero" width="512">
+</p>
+
 # Origin Zero · 当一条腿突然失效，机器人还能走多远？
 
 **第 529 步，左前腿的两个电机同时失去驱动力。** 三个模型从同一初始条件出发，谁也没收到预警。盯住画面下方的位移：姿势还能撑住，速度却可能已经归零。
