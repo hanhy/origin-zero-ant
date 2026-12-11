@@ -1,0 +1,2 @@
+# Replay verification compares the recorded CSV bytes, including their line endings.
+*.csv -text
