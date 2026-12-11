@@ -1,0 +1,8 @@
+{
+  "seed": 101, "hidden": 16, "population": 64, "train_horizon": 256,
+  "optimizer": "Open_ES, antithetic, centered ranks, Adam", "learning_rate": 0.04,
+  "search_std": 0.16, "initial_weight_std": 0.12, "observation_clip": 5.0,
+  "velocity_scale": 0.15, "fitness": "normal torso dx, common reset per generation",
+  "max_generations": 220, "stop": "first scheduled passing mean policy, or generation cap",
+  "video": "lower median validation speed, tie by seed, entire live episode"
+}

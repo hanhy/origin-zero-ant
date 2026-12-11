@@ -1,0 +1,14 @@
+{
+  "stage": 5,
+  "training_seeds": [11001, 11002, 11003],
+  "order_per_seed": ["plastic", "a", "ppo"],
+  "es_live_steps": 18000000,
+  "end_rule": "No early stopping for speed. Count live control transitions through first termination inclusive. At final generation consume remaining live slots in time-major, candidate-index order and update with actual displacement. Never credit inactive padding. Record every candidate length.",
+  "es_schedule": "Reuse successful pilot configurations, change horizon, search std and Adam LR after generation 650, same optimizer state and RNG. Same seeds and common reset per generation in both models.",
+  "validation": "Frozen protocol: 20 normal seeds at baseline, first completed update crossing each 100000 training steps and final checkpoint. No test cases.",
+  "clock": "Active monotonic time from worker start before JAX/environment setup, including compilation, training, normal validation and checkpoint writes. Exclude queue and interruptions. Same boundaries across models. PPO target = plastic final active seconds for that seed.",
+  "ppo_stop": "At full PPO update boundary reserve measured cost of final validation and save plus one update. Log target, actual and signed deviation. No idle padding. Tolerance max(5 seconds, 1% target).",
+  "ppo": {"num_envs":128,"unroll_length":16,"batch_size":32,"num_minibatches":4,"num_updates_per_batch":4,"learning_rate":0.0003,"discounting":0.97,"entropy_cost":0.01,"reward_scaling":0.1,"normalize_observations":true,"episode_length":1000,"action_repeat":1},
+  "basis": {"plastic_steps":17700102,"plastic_seconds":890.6763511286117,"a_steps":16959283,"a_seconds":812.4721403028816,"estimated_nine_active_hours":2.23,"planned_window_hours":10,"planned_active_ceiling_hours":8.5,"remaining_24h_at_lock_approx_hours":23,"gpu_memory_limit_fraction":0.25,"jax_allocator_fraction":0.12},
+  "resume": "Full state checkpoints. Each seed/model initializes independently. Residual-budget truncation and validation timing are fixed before formal results."
+}

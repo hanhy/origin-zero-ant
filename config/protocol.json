@@ -1,0 +1,166 @@
+{
+  "environment": {
+    "name": "ant",
+    "backend": "mjx",
+    "episode_control_steps": 1000,
+    "action_repeat": 1,
+    "stop": "first unhealthy step inclusive (torso z outside [0.2,1.0]) or horizon",
+    "autoreset": false,
+    "forward_position": "pipeline_state.x.pos[0,0] in world frame",
+    "dt": "env.dt"
+  },
+  "train_conditions": [
+    "normal"
+  ],
+  "pilot_seeds": [
+    101,
+    102,
+    103
+  ],
+  "training_seeds": [
+    11001,
+    11002,
+    11003
+  ],
+  "validation_seeds": [
+    21000,
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010,
+    21011,
+    21012,
+    21013,
+    21014,
+    21015,
+    21016,
+    21017,
+    21018,
+    21019
+  ],
+  "test_cases": [
+    {
+      "seed": 30000,
+      "onset": 457
+    },
+    {
+      "seed": 30001,
+      "onset": 521
+    },
+    {
+      "seed": 30002,
+      "onset": 570
+    },
+    {
+      "seed": 30003,
+      "onset": 595
+    },
+    {
+      "seed": 30004,
+      "onset": 595
+    },
+    {
+      "seed": 30005,
+      "onset": 587
+    },
+    {
+      "seed": 30006,
+      "onset": 598
+    },
+    {
+      "seed": 30007,
+      "onset": 412
+    },
+    {
+      "seed": 30008,
+      "onset": 565
+    },
+    {
+      "seed": 30009,
+      "onset": 454
+    },
+    {
+      "seed": 30010,
+      "onset": 529
+    },
+    {
+      "seed": 30011,
+      "onset": 490
+    },
+    {
+      "seed": 30012,
+      "onset": 560
+    },
+    {
+      "seed": 30013,
+      "onset": 477
+    },
+    {
+      "seed": 30014,
+      "onset": 553
+    },
+    {
+      "seed": 30015,
+      "onset": 477
+    },
+    {
+      "seed": 30016,
+      "onset": 400
+    },
+    {
+      "seed": 30017,
+      "onset": 475
+    },
+    {
+      "seed": 30018,
+      "onset": 573
+    },
+    {
+      "seed": 30019,
+      "onset": 487
+    }
+  ],
+  "pairing": "same case and onset across checkpoints, conditions and models; no signal to policy",
+  "test_conditions": {
+    "normal": {},
+    "front_left_off": [
+      2,
+      3
+    ],
+    "front_right_off": [
+      4,
+      5
+    ],
+    "back_left_off": [
+      6,
+      7
+    ],
+    "back_right_off": [
+      0,
+      1
+    ],
+    "action_scale": 0.5,
+    "floor_sliding_friction_scale": 0.5
+  },
+  "interventions": "zero both named motor inputs or multiply entire action or floor sliding friction by factor, from zero-based onset until episode end; friction requires verified effective contact change, otherwise report unavailable",
+  "pre_window": "[onset-100,onset)",
+  "post_window": "[onset,onset+200)",
+  "speed": "sum torso dx / (scheduled control transitions * env.dt); zero dx after termination including normal and curves",
+  "reward": "sum actual environment rewards through first terminal transition inclusive",
+  "retention": "per training seed and condition: mean post-window speed across 20 cases divided by mean pre-window speed; undefined if denominator < 0.1 m/s; always report absolute speed and termination rate",
+  "aggregation": "arithmetic mean over four legs, then equal weight across leg, action and friction classes. Incomplete if any required value missing; report available subsets explicitly",
+  "primary": "plastic minus A on held-out macro retention, paired by training seed",
+  "uncertainty": "mean and sample SD across training seeds; display points, training seed count and episode count separately",
+  "validation_schedule": "baseline then each 100000 training transitions at first completed optimizer update crossing boundary and final checkpoint; log actual step; count validation separately",
+  "threshold": "normal validation mean speed >= 0.5 m/s; first observed checkpoint, actual steps and elapsed wall time; otherwise report censored at budget",
+  "checkpoint": "final budget checkpoint; interrupted ES comparisons only at common saved training steps; record shortfall",
+  "budget": "same training transitions for A and plastic; PPO matched wall time per seed; fix numerical budget at H8 before formal runs; count compile, validation and checkpoint I/O in elapsed training wall time",
+  "video": "front_left_off, first training seed; rank common cases within each model by ascending post speed (ties by seed), sort by mean rank then seed; choose lower median",
+  "curves": "per-step means aligned to onset, shade one between-training-seed sample SD; normal training curve vs actual transitions"
+}
