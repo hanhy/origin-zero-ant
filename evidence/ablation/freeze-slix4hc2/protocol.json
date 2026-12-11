@@ -1,0 +1,120 @@
+{
+  "checkpoints": [
+    {
+      "model": "plastic",
+      "training_seed": 11001,
+      "checkpoint": "evidence/formal/11001/plastic/models/18000000.msgpack",
+      "sha256": "526cd624e46d551d77ea38934fafbe8a70f4c0c5279a5108e9c2b458a19d3d9c"
+    },
+    {
+      "model": "plastic",
+      "training_seed": 11002,
+      "checkpoint": "evidence/formal/11002/plastic/models/18000000.msgpack",
+      "sha256": "b88b76fbc961ea4d66f616e831a08dd411a01c9182a4e8675756af366f40fc63"
+    },
+    {
+      "model": "plastic",
+      "training_seed": 11003,
+      "checkpoint": "evidence/formal/11003/plastic/models/18000000.msgpack",
+      "sha256": "512ac910507b1df0262145e60e2105d7bce6908c8026dd67665a52f01432e18e"
+    }
+  ],
+  "cases": [
+    {
+      "seed": 30000,
+      "onset": 457
+    },
+    {
+      "seed": 30001,
+      "onset": 521
+    },
+    {
+      "seed": 30002,
+      "onset": 570
+    },
+    {
+      "seed": 30003,
+      "onset": 595
+    },
+    {
+      "seed": 30004,
+      "onset": 595
+    },
+    {
+      "seed": 30005,
+      "onset": 587
+    },
+    {
+      "seed": 30006,
+      "onset": 598
+    },
+    {
+      "seed": 30007,
+      "onset": 412
+    },
+    {
+      "seed": 30008,
+      "onset": 565
+    },
+    {
+      "seed": 30009,
+      "onset": 454
+    },
+    {
+      "seed": 30010,
+      "onset": 529
+    },
+    {
+      "seed": 30011,
+      "onset": 490
+    },
+    {
+      "seed": 30012,
+      "onset": 560
+    },
+    {
+      "seed": 30013,
+      "onset": 477
+    },
+    {
+      "seed": 30014,
+      "onset": 553
+    },
+    {
+      "seed": 30015,
+      "onset": 477
+    },
+    {
+      "seed": 30016,
+      "onset": 400
+    },
+    {
+      "seed": 30017,
+      "onset": 475
+    },
+    {
+      "seed": 30018,
+      "onset": 573
+    },
+    {
+      "seed": 30019,
+      "onset": 487
+    }
+  ],
+  "conditions": [
+    "normal",
+    "front_left_off",
+    "front_right_off",
+    "back_left_off",
+    "back_right_off",
+    "action_scale"
+  ],
+  "dt": 0.04999999701976776,
+  "pre_steps": 100,
+  "post_steps": 200,
+  "comparison": "continue minus freeze at onset; same shared state and weights",
+  "retention": "mean post / mean pre within training seed, missing if pre < 0.1 m/s",
+  "unavailable": {
+    "floor_sliding_friction_scale": "floor 1.0 to 0.5; effective contact friction remained 1.0 in milestone 2"
+  }
+}
