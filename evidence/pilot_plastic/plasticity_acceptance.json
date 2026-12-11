@@ -1,0 +1,26 @@
+{
+  "probe_steps": 64,
+  "disabled_vs_a_max_error": 0.0,
+  "reset_max_error": 0,
+  "replay_final_weights_max_error": 0,
+  "probe_max_drift": 0.05023550987243652,
+  "evolved_raw_coefficients": [
+    0.6132085919380188,
+    -0.792497456073761
+  ],
+  "local_rates": [
+    0.0005463818088173866,
+    -0.0006598216132260859
+  ],
+  "final_layer_peak_drifts": [
+    0.20000004768371582,
+    0.20000004768371582
+  ],
+  "bias_drift": 0,
+  "validation_episodes": 20,
+  "episodes_with_updates": 20,
+  "maximum_live_drift": 0.20000004768371582,
+  "maximum_single_update": 0.0025526583194732666,
+  "mean_live_clip_fraction": 0.08188112115309581,
+  "training_steps": 17700102
+}

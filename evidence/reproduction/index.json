@@ -1,0 +1,210 @@
+{
+  "original_commit": "b2a6b121",
+  "original_tracked_results_unchanged": true,
+  "runs": {
+    "small": {
+      "directory": "/opt/AntBoot/reproductions/small-rxh0axfr",
+      "verification": {
+        "mode": "train",
+        "small": true,
+        "episodes": 1080,
+        "scheduled_steps": 1080000,
+        "live_steps": 616293,
+        "runs": 9,
+        "files": {
+          "results/front_left_median.mp4": "edbc345becaef0a1302f8858f5fa88383587545fede2bf480c59a819957ebe62",
+          "results/recovery_es.png": "a2cb8c4ef8e08210fb0938e75bf0145d8f2aca3ef422baac7c579da71c00e836",
+          "results/recovery_ppo.png": "35055e2a68a57216f6ae722390bde4fc65e3cf0c4a1f3ef69c5b577b6fa8d5cf",
+          "results/retention.png": "f56527cd1ffc9442811c709df8106d19775963accd0d909dae3eb32cf20b39d0",
+          "results/summary.csv": "d8fb3988e996201b3b0aa6ddd8bbee6b39e9cdde68f0d8e88a8ff596667d08d7",
+          "results/training.png": "a289765bdc134c9ebc36a2032991675484728820bfc06885509edef8e703907e",
+          "results/video_selection.json": "18c8a5a3271b446ab335218d9b4d17d7c9896a3bcdea3c7153e9cba77a220b0b",
+          "REPORT.md": "48ea28a84ed2b3664cd7cdfa6159591bd0e76c5a2f1cc7f160f9a021e605568e"
+        }
+      },
+      "budget": 1500000,
+      "training": [
+        {
+          "seed": 11001,
+          "model": "plastic",
+          "training_steps": 1500000,
+          "active_seconds": 76.19183393381536,
+          "sampled_peak_MiB": 3474
+        },
+        {
+          "seed": 11001,
+          "model": "a",
+          "training_steps": 1500000,
+          "active_seconds": 75.63977070804685,
+          "sampled_peak_MiB": 3496
+        },
+        {
+          "seed": 11001,
+          "model": "ppo",
+          "training_steps": 1402880,
+          "active_seconds": 77.71556879393756,
+          "sampled_peak_MiB": 3482
+        },
+        {
+          "seed": 11002,
+          "model": "plastic",
+          "training_steps": 1500000,
+          "active_seconds": 71.10524515388533,
+          "sampled_peak_MiB": 3476
+        },
+        {
+          "seed": 11002,
+          "model": "a",
+          "training_steps": 1500000,
+          "active_seconds": 70.89154784521088,
+          "sampled_peak_MiB": 3476
+        },
+        {
+          "seed": 11002,
+          "model": "ppo",
+          "training_steps": 1503232,
+          "active_seconds": 71.62911399686709,
+          "sampled_peak_MiB": 3484
+        },
+        {
+          "seed": 11003,
+          "model": "plastic",
+          "training_steps": 1500000,
+          "active_seconds": 70.57687058579177,
+          "sampled_peak_MiB": 3484
+        },
+        {
+          "seed": 11003,
+          "model": "a",
+          "training_steps": 1500000,
+          "active_seconds": 68.77741228882223,
+          "sampled_peak_MiB": 3476
+        },
+        {
+          "seed": 11003,
+          "model": "ppo",
+          "training_steps": 1503232,
+          "active_seconds": 71.66670959070325,
+          "sampled_peak_MiB": 3484
+        }
+      ],
+      "video": {
+        "width": 1200,
+        "height": 372,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "1001"
+      }
+    },
+    "replay": {
+      "directory": "/opt/AntBoot/reproductions/replay-6c_ceijs",
+      "verification": {
+        "mode": "replay",
+        "small": false,
+        "episodes": 1080,
+        "scheduled_steps": 1080000,
+        "live_steps": 828843,
+        "runs": 9,
+        "files": {
+          "results/front_left_median.mp4": "9bea9db16dbf3f2473ae17302038ef188446c83c60223609375a8f5bcd504af2",
+          "results/recovery_es.png": "1eaff5123e5c74d9bbd408c8ed03226911a5340c9adcef74ed2efa15730e741e",
+          "results/recovery_ppo.png": "ece703302cd16a785389d13c1ad9175eb760802d4607c6fc205e5c24d7bd1f37",
+          "results/retention.png": "54d47ff808a1ba356b39749804ed1214a7ff297a504f93eee5c8326209ca2587",
+          "results/summary.csv": "06e48ba1143bc0cbdb89fa3ffe42662d821ba4a90ed0b9d0ef39e594817fc478",
+          "results/training.png": "100a26b5cfae2cbb0fb41064e5b4b6c7f6f9afdc5116a5ce87796a4a8a88e128",
+          "results/video_selection.json": "4622b03f0b956b8de611289b58e93b419bd947f279479f5fac0916df228ca9a4",
+          "REPORT.md": "7dae34af008987c363a9a21b371b26e94ba306d50cff0dcf137e265c9b112e57"
+        },
+        "original_product_hash_match": {
+          "results/front_left_median.mp4": false,
+          "results/recovery_es.png": true,
+          "results/recovery_ppo.png": true,
+          "results/retention.png": true,
+          "results/summary.csv": true,
+          "results/training.png": true,
+          "results/video_selection.json": true,
+          "REPORT.md": false
+        }
+      },
+      "budget": 18000000,
+      "training": [
+        {
+          "seed": 11001,
+          "model": "plastic",
+          "training_steps": 18000000,
+          "active_seconds": 675.4509105212055,
+          "sampled_peak_MiB": 3484
+        },
+        {
+          "seed": 11001,
+          "model": "a",
+          "training_steps": 18000000,
+          "active_seconds": 658.2122678309679,
+          "sampled_peak_MiB": 3476
+        },
+        {
+          "seed": 11001,
+          "model": "ppo",
+          "training_steps": 16703488,
+          "active_seconds": 676.1548642567359,
+          "sampled_peak_MiB": 3482
+        },
+        {
+          "seed": 11002,
+          "model": "plastic",
+          "training_steps": 18000000,
+          "active_seconds": 660.5473057399504,
+          "sampled_peak_MiB": 3492
+        },
+        {
+          "seed": 11002,
+          "model": "a",
+          "training_steps": 18000000,
+          "active_seconds": 659.9323050812818,
+          "sampled_peak_MiB": 3476
+        },
+        {
+          "seed": 11002,
+          "model": "ppo",
+          "training_steps": 16603136,
+          "active_seconds": 662.2171241990291,
+          "sampled_peak_MiB": 3484
+        },
+        {
+          "seed": 11003,
+          "model": "plastic",
+          "training_steps": 18000000,
+          "active_seconds": 662.464980228804,
+          "sampled_peak_MiB": 3480
+        },
+        {
+          "seed": 11003,
+          "model": "a",
+          "training_steps": 18000000,
+          "active_seconds": 660.8810378243215,
+          "sampled_peak_MiB": 3480
+        },
+        {
+          "seed": 11003,
+          "model": "ppo",
+          "training_steps": 16603136,
+          "active_seconds": 662.6950484500267,
+          "sampled_peak_MiB": 3484
+        }
+      ],
+      "video": {
+        "width": 1200,
+        "height": 372,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "1001"
+      }
+    }
+  },
+  "exact_trajectory_files": {
+    "*/*/*.npz": 54,
+    "*/*/*.csv.gz": 54
+  },
+  "decoded_video_psnr_db": {
+    "average": "93.274278",
+    "minimum": "65.970296"
+  }
+}

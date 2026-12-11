@@ -1,0 +1,1 @@
+{"model": "a", "seed": 11001, "training_steps": 18000000, "validation_steps": 2178363, "validations": 181, "threshold_steps": 14410299, "threshold_seconds": 530.1931201829575, "final_speed": 0.549116786639648, "final_sd": 0.29929861883049497, "final_reward": 1252.2345247030257, "generations": 677, "stop": "exact live-step budget", "active_seconds": 658.2122678309679}
